@@ -4,7 +4,7 @@ export const metadata = {
   title: 'TEO — Free SEO / AEO / GEO File Generator',
   description:
     'Generate clean robots.txt, sitemap.xml, and JSON-LD schema files in your browser. Zero tracking, zero signup, zero fluff.',
-  metadataBase: new URL('https://teo.vercel.app'),
+  metadataBase: new URL('https://teo-alpha.vercel.app'),
   openGraph: {
     title: 'TEO — Free SEO / AEO / GEO File Generator',
     description:
@@ -19,7 +19,7 @@ export default function RootLayout({ children }) {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: 'TEO',
-    url: 'https://teo.vercel.app',
+    url: 'https://teo-alpha.vercel.app',
     description:
       'Client-side generator for robots.txt, sitemap.xml, and JSON-LD schema.',
   };

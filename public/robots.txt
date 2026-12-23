@@ -15,4 +15,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://teo.vercel.app/sitemap.xml
+Sitemap: https://teo-alpha.vercel.app/sitemap.xml
