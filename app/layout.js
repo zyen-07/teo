@@ -12,6 +12,7 @@ export const metadata = {
     type: 'website',
   },
   robots: { index: true, follow: true },
+  alternates: { canonical: 'https://teo-alpha.vercel.app/' },
 };
 
 export default function RootLayout({ children }) {
