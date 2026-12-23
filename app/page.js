@@ -14,7 +14,7 @@ const PREFS_KEY = 'teo_site_url_v1';
 const CHECKLIST = [
   'Verify your domain in Google Search Console.',
   'Submit /sitemap.xml in Search Console and Bing Webmaster Tools.',
-  'Confirm your pages are not setting <meta name="robots" content="noindex">.',
+  'Confirm your pages are not setting a robots meta tag that blocks indexing.',
   'Check that HTTPS and your canonical URL match your primary domain.',
   'Add 3–5 clear, question-led H2 headings so AI engines can lift direct answers.',
   "Validate your JSON-LD snippet in Google's Rich Results Test before shipping.",
@@ -630,10 +630,7 @@ export default function Page() {
                     }))
                   }
                 />
-                <label
-                  htmlFor={`ck-${i}`}
-                  dangerouslySetInnerHTML={{ __html: text }}
-                />
+                <label htmlFor={`ck-${i}`}>{text}</label>
               </div>
             );
           })}
