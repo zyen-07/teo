@@ -1,18 +1,18 @@
 User-agent: *
 Disallow: /api/
 
-# AI search crawlers (explicitly allowed)
+# AI crawlers (same rules, repeated because named bots skip the * group)
 
 User-agent: GPTBot
-Allow: /
+Disallow: /api/
 
 User-agent: PerplexityBot
-Allow: /
+Disallow: /api/
 
 User-agent: ClaudeBot
-Allow: /
+Disallow: /api/
 
 User-agent: Google-Extended
-Allow: /
+Disallow: /api/
 
 Sitemap: https://teo-alpha.vercel.app/sitemap.xml

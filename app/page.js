@@ -252,14 +252,19 @@ export default function Page() {
               Honest generators for files you actually need.
             </span>
           </div>
-          <a
-            className="header-link"
-            href="https://github.com/zyen-07/teo"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            source
-          </a>
+          <nav className="header-nav">
+            <a className="header-link" href="/blog">
+              blog
+            </a>
+            <a
+              className="header-link"
+              href="https://github.com/zyen-07/teo"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              source
+            </a>
+          </nav>
         </div>
       </header>
 
