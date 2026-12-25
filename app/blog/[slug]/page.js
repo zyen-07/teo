@@ -33,6 +33,7 @@ export default function BlogPost({ params }) {
     headline: post.title,
     description: post.excerpt,
     datePublished: post.date,
+    author: { '@type': 'Organization', name: post.author || 'TEO' },
     url: `https://teo-alpha.vercel.app/blog/${post.slug}`,
   };
 
@@ -58,14 +59,27 @@ export default function BlogPost({ params }) {
 
       <main className="wrap">
         <article className="blog-post">
-          <time className="blog-date">{post.date}</time>
+          <div className="blog-meta">
+            <time className="blog-date">{post.date}</time>
+            <span className="blog-author">by {post.author || 'TEO'}</span>
+          </div>
           <h1 className="blog-post-title">{post.title}</h1>
-          {post.body.map((block, i) =>
-            block.type === 'h2' ? (
-              <h2 key={i} className="blog-h2">
-                {block.text}
-              </h2>
-            ) : (
+          {post.body.map((block, i) => {
+            if (block.type === 'h2') {
+              return (
+                <h2 key={i} className="blog-h2">
+                  {block.text}
+                </h2>
+              );
+            }
+            if (block.type === 'pre') {
+              return (
+                <pre key={i} className="blog-pre">
+                  <code>{block.text}</code>
+                </pre>
+              );
+            }
+            return (
               <p key={i} className="blog-p">
                 {block.text}
                 {block.link && (
@@ -75,8 +89,8 @@ export default function BlogPost({ params }) {
                   </>
                 )}
               </p>
-            )
-          )}
+            );
+          })}
           <div className="blog-back">
             <Link href="/blog">← back to all posts</Link>
           </div>
